@@ -15,6 +15,10 @@ At this point, you'll need to map these repos into the dev-container. To do this
 
 >   "source=...path-to-wyzeapy-repo.../wyzeapy/src/wyzeapy,target=${containerWorkspaceFolder}/config/custom_libraries/wyzeapy,type=bind",
 
+>    // this is just a hacky map of the above directory to the expected directory within the venv so that things like linting and autocomplete work correctly
+
+>    "source=...path-to-wyzeapy-repo.../wyzeapy/src/wyzeapy,target=${containerWorkspaceFolder}/venv/lib/python3.9/site-packages/wyzeapy,type=bind",
+
 >   ]
 
 
